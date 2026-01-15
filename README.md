@@ -3,7 +3,7 @@
 This repository contains a **FastAPI-based backend** for a personalized gym recommendation system deployed on **Render**.
 
 ## Overview
-The system provides workout and training plan recommendations using **machine learning similarity techniques** based on user fitness data and preferences.
+The system provides workout and training plan recommendations using **machine learning similarity techniques** based on user Health fitness data and preferences.
 
 ## Tech Stack
 - **Backend:** FastAPI (Python)
